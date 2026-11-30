@@ -1,0 +1,49 @@
+{
+  "model_id": "generic-sentiment-logistic-v1-7b759f49-b057-41ac-afa1-0a6fc96da761",
+  "model_type": "generic_sentiment_logistic_regression",
+  "dataset": "sentiment_150_rows.csv",
+  "dataset_provenance": "Generic Sentiment140 social-media tweets; not borrower sentiment",
+  "label_mapping": {
+    "0": "negative",
+    "4": "positive"
+  },
+  "random_seed": 42,
+  "train_rows": 120,
+  "test_rows": 30,
+  "class_counts": {
+    "0": 75,
+    "1": 75
+  },
+  "missing_values": {},
+  "accuracy": 0.7,
+  "macro_precision": 0.7250000000000001,
+  "macro_recall": 0.7,
+  "macro_f1": 0.6914285714285715,
+  "roc_auc": 0.76,
+  "confusion_matrix": [
+    [
+      8,
+      7
+    ],
+    [
+      2,
+      13
+    ]
+  ],
+  "class_metrics": {
+    "negative": {
+      "precision": 0.8,
+      "recall": 0.5333333333333333,
+      "f1": 0.64,
+      "support": 15
+    },
+    "positive": {
+      "precision": 0.65,
+      "recall": 0.8666666666666667,
+      "f1": 0.7428571428571429,
+      "support": 15
+    }
+  },
+  "artifact_path": "C:\\Users\\PC\\Downloads\\RecoveryIQ\\backend\\artifacts\\generic-sentiment-logistic-v1-7b759f49-b057-41ac-afa1-0a6fc96da761.joblib",
+  "trained_at": "2026-11-28T17:22:27.647370+00:00"
+}

@@ -1,0 +1,4 @@
+Dataset,Original rows,Output rows,Method
+Loan applications,100,100,Source only had 100 rows; all preserved
+Credit risk,5000,150,150-row stratified sample; columns preserved
+Sentiment140,1600000,150,150-row balanced sample; original columns/content preserved

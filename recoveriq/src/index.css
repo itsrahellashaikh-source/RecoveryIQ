@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #04090F;
+  --color-navy-900: #07111F;
+  --color-navy-800: #0B1726;
+  --color-navy-700: #101F31;
+  --color-navy-600: #15263A;
+  --color-navy-500: #1D3250;
+  --color-navy-400: #253D61;
+  
+  --color-cyan-400: #42D9FF;
+  --color-cyan-300: #7AE7FF;
+  --color-cyan-500: #1BC5EE;
+  
+  --color-violet-400: #8C72FF;
+  --color-violet-300: #A99BFF;
+  --color-violet-500: #6B52EE;
+  
+  --color-teal-400: #32D6A0;
+  --color-teal-300: #5FEFC0;
+  --color-teal-500: #22B887;
+
+  --font-sans: 'Inter', 'Manrope', system-ui, sans-serif;
+  --font-display: 'Manrope', 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: #07111F;
+  color: #E2E8F0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1726;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #253D61;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #42D9FF44;
+}
+
+.leaflet-container {
+  background: #07111F !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.leaflet-tile-pane {
+  filter: brightness(0.6) saturate(0.5) hue-rotate(180deg);
+}
+
+.demo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background: rgba(66, 217, 255, 0.1);
+  border: 1px solid rgba(66, 217, 255, 0.3);
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #42D9FF;
+  text-transform: uppercase;
+}
+
+.glass-panel {
+  background: rgba(16, 31, 49, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(37, 61, 97, 0.6);
+}
+
+.gradient-text-cyan {
+  background: linear-gradient(135deg, #42D9FF, #32D6A0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-violet {
+  background: linear-gradient(135deg, #8C72FF, #42D9FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Recharts dark theme overrides */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(37, 61, 97, 0.5) !important;
+}
+
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #101F31 !important;
+  border: 1px solid rgba(37, 61, 97, 0.8) !important;
+  border-radius: 8px !important;
+}
+
+.recharts-text {
+  fill: #94A3B8 !important;
+  font-size: 12px !important;
+}
+
+/* Smooth transitions */
+.sidebar-transition {
+  transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid rgba(66, 217, 255, 0.5);
+  outline-offset: 2px;
+}

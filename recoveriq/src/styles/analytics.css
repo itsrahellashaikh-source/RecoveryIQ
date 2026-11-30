@@ -1,0 +1,235 @@
+.analytics-page {
+  --analytics-border: rgba(37, 61, 97, 0.62);
+  --analytics-surface: rgba(16, 31, 49, 0.96);
+  --analytics-cyan-glow: rgba(66, 217, 255, 0.12);
+}
+
+.analytics-page .analytics-filters {
+  border-color: var(--analytics-border);
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(66, 217, 255, 0.045), transparent 38%),
+    linear-gradient(145deg, rgba(16, 31, 49, 0.98), rgba(9, 22, 37, 0.98));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.analytics-page .analytics-filters input:not([type='checkbox']),
+.analytics-page .analytics-filters select {
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.analytics-page .analytics-filters input:not([type='checkbox']):focus,
+.analytics-page .analytics-filters select:focus {
+  border-color: rgba(66, 217, 255, 0.62);
+  box-shadow: 0 0 0 3px rgba(66, 217, 255, 0.08);
+  outline: none;
+}
+
+.analytics-page .analytics-filters button {
+  transition: transform 140ms ease, border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.analytics-page .analytics-filters button:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+.analytics-page .analytics-filters button:not(:disabled):active {
+  transform: translateY(0);
+}
+
+.analytics-page .analytics-chart-stack {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: analytics-enter 420ms ease both;
+}
+
+.analytics-page .analytics-chart-card {
+  position: relative;
+  min-width: 0;
+  overflow: visible;
+  border-color: var(--analytics-border);
+  background:
+    radial-gradient(ellipse at 4% 0%, rgba(66, 217, 255, 0.055), transparent 42%),
+    linear-gradient(145deg, rgba(16, 31, 49, 0.98), rgba(8, 20, 34, 0.98));
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.018);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.analytics-page .analytics-chart-card:hover {
+  border-color: rgba(66, 217, 255, 0.34);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.22), 0 0 24px rgba(66, 217, 255, 0.045);
+}
+
+.analytics-page .analytics-chart-card > div:first-child {
+  border-color: rgba(37, 61, 97, 0.42);
+}
+
+.analytics-page .analytics-chart-card .recharts-cartesian-grid line {
+  stroke: rgba(100, 130, 165, 0.13);
+}
+
+.analytics-page .analytics-chart-card .recharts-cartesian-axis-line,
+.analytics-page .analytics-chart-card .recharts-cartesian-axis-tick-line {
+  stroke: rgba(100, 130, 165, 0.22);
+}
+
+.analytics-page .analytics-chart-card .recharts-cartesian-axis-tick-value {
+  fill: #8da1b9;
+  font-size: 10px;
+}
+
+.analytics-page .analytics-chart-card .recharts-legend-item-text {
+  color: #b6c4d5 !important;
+}
+
+.analytics-page .analytics-chart-card .recharts-tooltip-wrapper {
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.42));
+  transition: opacity 120ms ease;
+}
+
+.analytics-page .analytics-chart-card .recharts-default-tooltip {
+  border: 1px solid rgba(66, 217, 255, 0.28) !important;
+  border-radius: 10px !important;
+  background: linear-gradient(145deg, rgba(16, 31, 49, 0.98), rgba(7, 17, 31, 0.98)) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  padding: 9px 12px !important;
+}
+
+.analytics-page .analytics-chart-card .recharts-tooltip-label,
+.analytics-page .analytics-chart-card .recharts-tooltip-item {
+  color: #e2edf8 !important;
+}
+
+.analytics-page .analytics-chart-card .recharts-area-area,
+.analytics-page .analytics-chart-card .recharts-area-curve,
+.analytics-page .analytics-chart-card .recharts-line-curve,
+.analytics-page .analytics-chart-card .recharts-bar-rectangle path,
+.analytics-page .analytics-chart-card .recharts-pie-sector path {
+  transition: opacity 180ms ease, filter 180ms ease, stroke-width 180ms ease;
+}
+
+.analytics-page .analytics-chart-card .recharts-area-curve,
+.analytics-page .analytics-chart-card .recharts-line-curve {
+  filter: drop-shadow(0 0 4px rgba(66, 217, 255, 0.16));
+}
+
+.analytics-page .analytics-chart-card .recharts-bar-rectangle:hover path,
+.analytics-page .analytics-chart-card .recharts-pie-sector:hover path {
+  filter: drop-shadow(0 0 6px rgba(66, 217, 255, 0.34));
+}
+
+.analytics-page .analytics-chart-card .recharts-pie-sector path {
+  stroke: rgba(7, 17, 31, 0.9);
+  stroke-width: 2px;
+}
+
+.analytics-page .analytics-chart-card button {
+  transition: color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.analytics-page .analytics-chart-card button:hover {
+  color: #dff8ff;
+}
+
+.analytics-page .analytics-trend-card .recharts-surface {
+  overflow: visible;
+}
+
+.analytics-page .analytics-agent-chart table tbody tr {
+  transition: background-color 140ms ease;
+}
+
+.analytics-page .analytics-agent-chart table tbody tr:hover {
+  background: rgba(66, 217, 255, 0.045);
+}
+
+.analytics-page .analytics-summary {
+  border-top: 1px solid rgba(66, 217, 255, 0.11);
+  padding-top: 1.25rem;
+}
+
+.analytics-page .analytics-metric-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-color: rgba(37, 61, 97, 0.62);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(66, 217, 255, 0.07), transparent 48%),
+    linear-gradient(145deg, rgba(16, 31, 49, 0.98), rgba(8, 20, 34, 0.98));
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.025);
+  transition: transform 170ms ease, border-color 170ms ease, box-shadow 170ms ease, background-color 170ms ease;
+}
+
+.analytics-page .analytics-metric-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(66, 217, 255, 0.44);
+  box-shadow: 0 15px 28px rgba(0, 0, 0, 0.24), 0 0 18px rgba(66, 217, 255, 0.075);
+}
+
+.analytics-page .analytics-metric-card:active {
+  transform: translateY(-1px);
+}
+
+.analytics-page .analytics-metric-card:focus-visible {
+  outline: 2px solid rgba(66, 217, 255, 0.7);
+  outline-offset: 2px;
+}
+
+.analytics-page .analytics-metric-value {
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.analytics-page .analytics-metric-indicator {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  width: 2.25rem;
+  height: 2px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, rgba(66, 217, 255, 0.15), rgba(66, 217, 255, 0.78), rgba(66, 217, 255, 0.15));
+  opacity: 0.72;
+  transition: width 170ms ease, opacity 170ms ease;
+}
+
+.analytics-page .analytics-metric-card:hover .analytics-metric-indicator {
+  width: 3.5rem;
+  opacity: 1;
+}
+
+.analytics-page .analytics-summary > div:first-child {
+  gap: 0.75rem;
+}
+
+@keyframes analytics-enter {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 640px) {
+  .analytics-page {
+    overflow-x: hidden;
+  }
+
+  .analytics-page .analytics-chart-card .recharts-cartesian-axis-tick-value {
+    font-size: 9px;
+  }
+
+  .analytics-page .analytics-summary > div:first-child {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .analytics-page *,
+  .analytics-page *::before,
+  .analytics-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

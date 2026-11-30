@@ -1,0 +1,667 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* ==========================================================================
+   RecoverIQ Landing Page Scoped Visual System (.rq-lp-*)
+   Isolated from Login, Register, and internal app styles.
+   ========================================================================== */
+
+.rq-lp-root {
+  --rq-font-display: 'Space Grotesk', 'Sora', system-ui, sans-serif;
+  --rq-font-body: 'Sora', 'Inter', system-ui, sans-serif;
+  --rq-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  font-family: var(--rq-font-body);
+  background-color: #020611;
+  background-image:
+    radial-gradient(ellipse 85% 50% at 50% -10%, rgba(56, 189, 248, 0.16), transparent 65%),
+    radial-gradient(ellipse 50% 38% at 88% 10%, rgba(37, 99, 235, 0.12), transparent 60%),
+    radial-gradient(ellipse 45% 35% at 10% 24%, rgba(45, 212, 191, 0.08), transparent 60%);
+}
+
+.rq-lp-display {
+  font-family: var(--rq-font-display);
+  letter-spacing: -0.03em;
+}
+
+.rq-lp-mono {
+  font-family: var(--rq-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.rq-lp-hero-title {
+  font-family: var(--rq-font-display);
+  font-size: clamp(2.45rem, 5.4vw, 4.35rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.rq-lp-gradient-text {
+  background: linear-gradient(
+    110deg,
+    #e0f2fe 0%,
+    #67e8f9 25%,
+    #38bdf8 50%,
+    #60a5fa 75%,
+    #5eead4 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: rq-lp-shimmer 7s ease-in-out infinite;
+}
+
+@keyframes rq-lp-shimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Architectural Grid + Perspective Mask */
+.rq-lp-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 50%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 50%, transparent 100%);
+}
+
+/* Subtle Particle Field (CSS-only, zero JS overhead) */
+.rq-lp-particles {
+  background-image:
+    radial-gradient(1.5px 1.5px at 15% 25%, rgba(125, 211, 252, 0.35) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 78% 18%, rgba(94, 234, 212, 0.3) 50%, transparent 100%),
+    radial-gradient(1px 1px at 42% 62%, rgba(56, 189, 248, 0.3) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 88% 58%, rgba(96, 165, 250, 0.28) 50%, transparent 100%),
+    radial-gradient(1px 1px at 26% 78%, rgba(103, 232, 249, 0.25) 50%, transparent 100%);
+  background-size: 100% 100%;
+  animation: rq-lp-drift 16s ease-in-out infinite alternate;
+}
+
+@keyframes rq-lp-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(0, -10px, 0);
+    opacity: 1;
+  }
+}
+
+/* Floating Ambient Orbs */
+.rq-lp-orb {
+  animation: rq-lp-float 11s ease-in-out infinite;
+}
+
+@keyframes rq-lp-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -16px, 0) scale(1.03);
+  }
+}
+
+/* Glassmorphic Card with Animated Border Glow */
+.rq-lp-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(12, 24, 42, 0.85) 0%, rgba(6, 13, 25, 0.94) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  box-shadow:
+    0 20px 50px -24px rgba(2, 6, 23, 0.9),
+    0 1px 0 0 rgba(255, 255, 255, 0.05) inset;
+  backdrop-filter: blur(12px);
+  transition:
+    border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(56, 189, 248, 0.38),
+    rgba(45, 212, 191, 0.12) 45%,
+    transparent 75%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.rq-lp-card:hover {
+  border-color: rgba(56, 189, 248, 0.32);
+  box-shadow:
+    0 28px 60px -22px rgba(2, 6, 23, 0.95),
+    0 0 34px -14px rgba(56, 189, 248, 0.24),
+    0 1px 0 0 rgba(186, 230, 253, 0.12) inset;
+}
+
+.rq-lp-card:hover::before {
+  opacity: 1;
+}
+
+/* Command Center Window Frame */
+.rq-lp-preview-window {
+  position: relative;
+  background: linear-gradient(180deg, rgba(10, 21, 38, 0.97) 0%, rgba(5, 11, 22, 0.99) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  box-shadow:
+    0 45px 110px -30px rgba(0, 0, 0, 0.92),
+    0 0 70px -28px rgba(56, 189, 248, 0.24),
+    0 1px 0 0 rgba(255, 255, 255, 0.08) inset;
+}
+
+/* Primary CTA Button with Light Sweep */
+.rq-lp-btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #42d9ff 0%, #38bdf8 50%, #3b82f6 100%);
+  box-shadow:
+    0 12px 32px -10px rgba(56, 189, 248, 0.5),
+    0 1px 0 0 rgba(255, 255, 255, 0.4) inset;
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    filter 0.2s ease;
+}
+
+.rq-lp-btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.rq-lp-btn-primary:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    0 18px 40px -10px rgba(56, 189, 248, 0.65),
+    0 1px 0 0 rgba(255, 255, 255, 0.5) inset;
+}
+
+.rq-lp-btn-primary:hover::after {
+  left: 145%;
+}
+
+.rq-lp-btn-primary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Secondary Glass Button with Animated Border */
+.rq-lp-btn-secondary {
+  position: relative;
+  overflow: hidden;
+  background: rgba(10, 21, 38, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.rq-lp-btn-secondary:hover {
+  transform: translateY(-1px);
+  background: rgba(15, 31, 56, 0.95);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow:
+    0 14px 32px -12px rgba(2, 6, 23, 0.85),
+    0 0 22px -10px rgba(56, 189, 248, 0.35);
+}
+
+.rq-lp-btn-secondary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Entire Landing Page Continuous Futuristic Background */
+.rq-lp-page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #020611;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(2, 6, 17, 0.42) 0%,
+      rgba(4, 10, 22, 0.54) 50%,
+      rgba(2, 6, 17, 0.76) 100%
+    ),
+    url('../assets/landing-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Section Hairline Divider */
+.rq-lp-divider {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.11);
+}
+
+/* Built for Financial Institutions — Enterprise Institution Cards */
+.rq-lp-inst-card {
+  position: relative;
+  background-color: #0b1728;
+  background-image: radial-gradient(
+    110% 75% at 15% 0%,
+    rgba(66, 217, 255, 0.065),
+    transparent 60%
+  );
+  border: 1px solid #1c3045;
+  box-shadow:
+    0 18px 42px -24px rgba(2, 6, 23, 0.9),
+    0 1px 0 0 rgba(244, 248, 255, 0.04) inset;
+  transition:
+    background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-inst-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(66, 217, 255, 0.55),
+    rgba(57, 139, 255, 0.28) 50%,
+    rgba(28, 48, 69, 0.25) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.rq-lp-inst-card:hover {
+  background-color: #101f32;
+  background-image: radial-gradient(
+    120% 85% at 15% 0%,
+    rgba(66, 217, 255, 0.11),
+    rgba(57, 139, 255, 0.04) 45%,
+    transparent 70%
+  );
+  border-color: rgba(66, 217, 255, 0.42);
+  box-shadow:
+    0 24px 52px -22px rgba(2, 6, 23, 0.95),
+    0 0 28px -14px rgba(66, 217, 255, 0.24),
+    0 1px 0 0 rgba(66, 217, 255, 0.14) inset;
+}
+
+.rq-lp-inst-card:hover::before {
+  opacity: 1;
+}
+
+/* Every Recovery Workflow, Unified — Modular Capability Cards */
+.rq-lp-cap-card {
+  position: relative;
+  background-color: #0b1728;
+  background-image: radial-gradient(
+    100% 70% at 90% 100%,
+    rgba(57, 139, 255, 0.055),
+    transparent 65%
+  );
+  border: 1px solid #1c3045;
+  box-shadow:
+    0 18px 44px -24px rgba(2, 6, 23, 0.9),
+    0 1px 0 0 rgba(244, 248, 255, 0.04) inset;
+  transition:
+    background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-cap-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    145deg,
+    rgba(66, 217, 255, 0.45),
+    rgba(0, 214, 163, 0.25) 45%,
+    rgba(57, 139, 255, 0.25) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.rq-lp-cap-card:hover {
+  background-color: #101f32;
+  border-color: rgba(66, 217, 255, 0.38);
+  box-shadow:
+    0 26px 56px -22px rgba(2, 6, 23, 0.95),
+    0 0 30px -14px rgba(57, 139, 255, 0.22),
+    0 1px 0 0 rgba(66, 217, 255, 0.12) inset;
+}
+
+.rq-lp-cap-card:hover::before {
+  opacity: 1;
+}
+
+/* Operational Lifecycle Stage Cards */
+.rq-lp-stage-card {
+  position: relative;
+  background-color: #0b1728;
+  background-image: radial-gradient(
+    115% 80% at 50% 0%,
+    rgba(66, 217, 255, 0.06),
+    transparent 65%
+  );
+  border: 1px solid #1c3045;
+  box-shadow:
+    0 20px 48px -24px rgba(2, 6, 23, 0.92),
+    0 1px 0 0 rgba(244, 248, 255, 0.04) inset;
+  transition:
+    background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-stage-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    140deg,
+    rgba(66, 217, 255, 0.52),
+    rgba(57, 139, 255, 0.28) 50%,
+    rgba(0, 214, 163, 0.25) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.rq-lp-stage-card:hover,
+.rq-lp-stage-card[data-active='true'] {
+  background-color: #101f32;
+  border-color: rgba(66, 217, 255, 0.4);
+  box-shadow:
+    0 26px 56px -22px rgba(2, 6, 23, 0.95),
+    0 0 32px -14px rgba(66, 217, 255, 0.25),
+    0 1px 0 0 rgba(66, 217, 255, 0.14) inset;
+}
+
+.rq-lp-stage-card:hover::before,
+.rq-lp-stage-card[data-active='true']::before {
+  opacity: 1;
+}
+
+/* Enterprise Accountability Feature Tiles */
+.rq-lp-tile {
+  position: relative;
+  background: linear-gradient(180deg, rgba(11, 23, 40, 0.94) 0%, rgba(8, 19, 33, 0.98) 100%);
+  border: 1px solid #1c3045;
+  box-shadow:
+    0 14px 36px -20px rgba(2, 6, 23, 0.9),
+    0 1px 0 0 rgba(244, 248, 255, 0.04) inset;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 214, 163, 0.45),
+    rgba(66, 217, 255, 0.35) 55%,
+    transparent 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.rq-lp-tile:hover {
+  background: linear-gradient(180deg, rgba(16, 31, 50, 0.98) 0%, rgba(11, 23, 40, 0.99) 100%);
+  border-color: rgba(0, 214, 163, 0.38);
+  box-shadow:
+    0 20px 44px -20px rgba(2, 6, 23, 0.95),
+    0 0 26px -14px rgba(0, 214, 163, 0.24);
+}
+
+.rq-lp-tile:hover::before {
+  opacity: 1;
+}
+
+/* Final CTA Focal Frame */
+.rq-lp-cta-frame {
+  position: relative;
+  background:
+    radial-gradient(90% 70% at 50% 0%, rgba(66, 217, 255, 0.12), transparent 65%),
+    radial-gradient(60% 60% at 85% 100%, rgba(0, 214, 163, 0.08), transparent 65%),
+    linear-gradient(180deg, rgba(11, 23, 40, 0.96) 0%, rgba(5, 11, 22, 0.99) 100%);
+  border: 1px solid rgba(66, 217, 255, 0.24);
+  box-shadow:
+    0 42px 100px -30px rgba(0, 0, 0, 0.95),
+    0 0 70px -28px rgba(66, 217, 255, 0.22),
+    0 1px 0 0 rgba(255, 255, 255, 0.09) inset;
+}
+
+/* Footer Link Underline Microinteraction */
+.rq-lp-footer-link {
+  position: relative;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.rq-lp-footer-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, #42d9ff, #00d6a3);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rq-lp-footer-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* ==========================================================================
+   Holographic Globe & Projection Visual (.rq-lp-globe-*)
+   ========================================================================== */
+
+.rq-lp-globe-stage {
+  perspective: 1100px;
+}
+
+.rq-lp-globe-float {
+  animation: rq-lp-globe-bob 8s ease-in-out infinite;
+}
+
+@keyframes rq-lp-globe-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.rq-lp-globe-sphere {
+  background:
+    radial-gradient(circle at 32% 28%, rgba(103, 232, 249, 0.28), rgba(57, 139, 255, 0.14) 42%, rgba(5, 11, 22, 0.92) 78%),
+    radial-gradient(circle at 70% 75%, rgba(66, 217, 255, 0.22), transparent 55%);
+  border: 1px solid rgba(66, 217, 255, 0.36);
+  box-shadow:
+    0 0 48px -10px rgba(66, 217, 255, 0.38),
+    0 0 90px -20px rgba(57, 139, 255, 0.32),
+    inset 0 0 28px rgba(66, 217, 255, 0.22);
+}
+
+.rq-lp-globe-meridian {
+  animation: rq-lp-spin-slow 34s linear infinite;
+}
+
+.rq-lp-hud-ring {
+  animation: rq-lp-spin-reverse 42s linear infinite;
+}
+
+.rq-lp-orbit-a {
+  transform: rotateX(72deg) rotateY(-16deg);
+  animation: rq-lp-orbit-spin-a 16s linear infinite;
+}
+
+.rq-lp-orbit-b {
+  transform: rotateX(74deg) rotateY(20deg);
+  animation: rq-lp-orbit-spin-b 22s linear infinite reverse;
+}
+
+.rq-lp-platform-ring {
+  transform: rotateX(76deg);
+  animation: rq-lp-spin-slow 24s linear infinite;
+}
+
+.rq-lp-beam {
+  background: linear-gradient(
+    180deg,
+    rgba(66, 217, 255, 0) 0%,
+    rgba(66, 217, 255, 0.24) 55%,
+    rgba(66, 217, 255, 0.45) 100%
+  );
+  animation: rq-lp-beam-pulse 4.5s ease-in-out infinite;
+}
+
+.rq-lp-particle {
+  animation: rq-lp-particle-rise 5.5s ease-in-out infinite;
+}
+
+@keyframes rq-lp-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rq-lp-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rq-lp-orbit-spin-a {
+  from {
+    transform: rotateX(72deg) rotateY(-16deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(72deg) rotateY(-16deg) rotateZ(360deg);
+  }
+}
+
+@keyframes rq-lp-orbit-spin-b {
+  from {
+    transform: rotateX(74deg) rotateY(20deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(74deg) rotateY(20deg) rotateZ(360deg);
+  }
+}
+
+@keyframes rq-lp-beam-pulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes rq-lp-particle-rise {
+  0% {
+    transform: translate3d(0, 8px, 0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(0, -28px, 0);
+    opacity: 0;
+  }
+}
+
+.rq-lp-hero-shield {
+  animation: rq-lp-shield-bob 8s ease-in-out infinite;
+}
+
+@keyframes rq-lp-shield-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rq-lp-root *,
+  .rq-lp-root *::before,
+  .rq-lp-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

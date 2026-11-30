@@ -1,0 +1,9 @@
+Check,Value,Notes
+Total records,150,Exactly 150 synthetic demo records
+Unique accounts,150,No duplicate account IDs
+Unique borrowers,150,One synthetic borrower ID per row
+Cities represented,20,Indian city/state examples
+States/UTs represented,10,Indian locations
+Agent IDs represented,15,Synthetic agent identifiers
+Recovery statuses,5,Multiple workflow states
+Record label,SYNTHETIC_DEMO,Not real customer or banking data

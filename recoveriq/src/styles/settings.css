@@ -1,0 +1,230 @@
+.settings-page {
+  --settings-border: rgba(37, 61, 97, 0.62);
+  --settings-surface: rgba(7, 17, 31, 0.78);
+}
+
+.settings-page .settings-card,
+.settings-page .settings-save-card,
+.settings-page .settings-expandable {
+  min-width: 0;
+  border-color: var(--settings-border);
+  background:
+    radial-gradient(ellipse at 2% 0%, rgba(66, 217, 255, 0.035), transparent 44%),
+    linear-gradient(145deg, rgba(16, 31, 49, 0.98), rgba(8, 20, 34, 0.98));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.018);
+}
+
+.settings-page .settings-card,
+.settings-page .settings-expandable {
+  transition: border-color 170ms ease, box-shadow 170ms ease;
+}
+
+.settings-page .settings-card:hover,
+.settings-page .settings-expandable[open] {
+  border-color: rgba(66, 217, 255, 0.3);
+  box-shadow: 0 15px 34px rgba(0, 0, 0, 0.2), 0 0 20px rgba(66, 217, 255, 0.035);
+}
+
+.settings-page .settings-value {
+  min-width: 0;
+  border: 1px solid rgba(37, 61, 97, 0.42);
+  border-radius: 0.65rem;
+  padding: 0.75rem;
+  background: var(--settings-surface);
+}
+
+.settings-page .settings-control {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid rgba(37, 61, 97, 0.68);
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.75rem;
+  background: #07111f;
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.settings-page .settings-control:focus {
+  border-color: rgba(66, 217, 255, 0.66);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(66, 217, 255, 0.09);
+}
+
+.settings-page .settings-control option {
+  background: #07111f;
+  color: #e2e8f0;
+}
+
+.settings-page .settings-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.settings-page .settings-toggle {
+  position: relative;
+  flex: 0 0 auto;
+  width: 2.75rem;
+  height: 1.5rem;
+  appearance: none;
+  border: 1px solid rgba(100, 116, 139, 0.45);
+  border-radius: 999px;
+  background: #334155;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.settings-page .settings-toggle::after {
+  position: absolute;
+  top: 0.16rem;
+  left: 0.16rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  background: #f8fafc;
+  content: '';
+  transition: transform 150ms ease;
+}
+
+.settings-page .settings-toggle:checked {
+  border-color: rgba(66, 217, 255, 0.85);
+  background: #0891b2;
+  box-shadow: 0 0 14px rgba(66, 217, 255, 0.16);
+}
+
+.settings-page .settings-toggle:checked::after {
+  transform: translateX(1.22rem);
+}
+
+.settings-page .settings-toggle:focus-visible {
+  outline: 2px solid rgba(66, 217, 255, 0.75);
+  outline-offset: 3px;
+}
+
+.settings-page .settings-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(66, 217, 255, 0.18), rgba(37, 61, 97, 0.28), transparent);
+}
+
+.settings-page .settings-expandable {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--settings-border);
+  border-radius: 0.8rem;
+}
+
+.settings-page .settings-expandable > summary {
+  display: flex;
+  min-height: 4.5rem;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.settings-page .settings-expandable > summary::-webkit-details-marker {
+  display: none;
+}
+
+.settings-page .settings-expandable > summary:hover {
+  background: rgba(66, 217, 255, 0.035);
+}
+
+.settings-page .settings-section-icon {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(66, 217, 255, 0.16);
+  border-radius: 0.6rem;
+  background: rgba(66, 217, 255, 0.07);
+  color: #67e8f9;
+}
+
+.settings-page .settings-chevron {
+  flex: 0 0 auto;
+  transition: transform 150ms ease;
+}
+
+.settings-page .settings-expandable[open] .settings-chevron {
+  transform: rotate(180deg);
+}
+
+.settings-page .settings-expandable-content {
+  border-top: 1px solid rgba(37, 61, 97, 0.42);
+  padding: 1rem;
+}
+
+.settings-page .settings-primary-button,
+.settings-page .settings-secondary-button {
+  display: inline-flex;
+  min-height: 2.35rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  transition: transform 140ms ease, border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.settings-page .settings-primary-button {
+  border: 1px solid rgba(66, 217, 255, 0.38);
+  background: rgba(66, 217, 255, 0.12);
+  color: #67e8f9;
+}
+
+.settings-page .settings-secondary-button {
+  border: 1px solid rgba(100, 116, 139, 0.4);
+  background: rgba(15, 23, 42, 0.45);
+  color: #a7b3c5;
+}
+
+.settings-page .settings-primary-button:not(:disabled):hover {
+  border-color: rgba(66, 217, 255, 0.65);
+  background: rgba(66, 217, 255, 0.19);
+  transform: translateY(-1px);
+}
+
+.settings-page .settings-secondary-button:not(:disabled):hover {
+  border-color: rgba(148, 163, 184, 0.6);
+  background: rgba(30, 41, 59, 0.72);
+  color: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+.settings-page .settings-primary-button:disabled,
+.settings-page .settings-secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@media (max-width: 640px) {
+  .settings-page {
+    padding: 1rem;
+  }
+
+  .settings-page .settings-expandable > summary {
+    padding: 0.8rem;
+  }
+
+  .settings-page .settings-expandable-content {
+    padding: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-page *,
+  .settings-page *::before,
+  .settings-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

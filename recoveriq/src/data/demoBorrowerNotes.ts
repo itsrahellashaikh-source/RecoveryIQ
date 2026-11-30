@@ -1,0 +1,7 @@
+import type { BorrowerNote } from '../types';
+
+export const demoBorrowerNotes: BorrowerNote[] = [
+  { note_id: 'NOTE-001', account_id: 'REC-ACC-0009', borrower_id: 'DEMO-BOR-0009', agent_id: 'AGENT-011', language: 'Hindi', original_statement: 'मैं अभी कोई भुगतान नहीं कर सकता। मेरा काम बंद है।', translated_statement: 'I cannot make any payment right now. My work has stopped.', non_payment_reason: 'Job loss / business closure', promised_payment_date: null, created_at: '2026-11-28T10:45:00', transcription_method: 'Manual' },
+  { note_id: 'NOTE-002', account_id: 'REC-ACC-0004', borrower_id: 'DEMO-BOR-0004', agent_id: 'AGENT-013', language: 'English', original_statement: 'I had a medical emergency last month. I will pay next week.', translated_statement: 'I had a medical emergency last month. I will pay next week.', non_payment_reason: 'Medical emergency', promised_payment_date: '2026-12-05', created_at: '2026-11-25T14:00:00', transcription_method: 'Manual' },
+  { note_id: 'NOTE-003', account_id: 'REC-ACC-0054', borrower_id: 'DEMO-BOR-0054', agent_id: 'AGENT-005', language: 'Marathi', original_statement: 'माझ्याकडे आत्ता पैसे नाहीत. पुढच्या महिन्यात देतो.', translated_statement: 'I do not have money right now. I will pay next month.', non_payment_reason: 'Cash flow shortage', promised_payment_date: '2026-12-15', created_at: '2026-11-28T12:00:00', transcription_method: 'Simulated Voice' },
+];

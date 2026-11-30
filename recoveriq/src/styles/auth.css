@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* ==========================================================================
+   RecoverIQ Auth Pages Scoped Visual System (.rq-auth-*)
+   Used exclusively by Login.tsx, Register.tsx, and AuthIntelligenceVisual.tsx.
+   ========================================================================== */
+
+.rq-auth-root {
+  font-family: 'Sora', 'Inter', system-ui, sans-serif;
+  background-color: #050b16;
+  color: #f4f8ff;
+}
+
+.rq-auth-display {
+  font-family: 'Space Grotesk', 'Sora', system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.rq-auth-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Subtle Dark Geospatial Terrain Background with Strong Readability Overlay */
+.rq-auth-geo-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #050b16;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(5, 11, 22, 0.84) 0%,
+      rgba(8, 19, 33, 0.88) 55%,
+      rgba(5, 11, 22, 0.94) 100%
+    ),
+    url('../assets/landing-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Very Subtle Grid Pattern */
+.rq-auth-grid {
+  background-image:
+    linear-gradient(to right, rgba(66, 217, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 217, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 40%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 40%, #000 40%, transparent 100%);
+}
+
+/* Restrained Glass Card Surface */
+.rq-auth-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(11, 23, 40, 0.92) 0%, rgba(8, 19, 33, 0.96) 100%);
+  border: 1px solid #1c3045;
+  box-shadow:
+    0 24px 60px -24px rgba(2, 6, 14, 0.88),
+    0 0 42px -22px rgba(66, 217, 255, 0.16),
+    0 1px 0 0 rgba(244, 248, 255, 0.05) inset;
+  backdrop-filter: blur(14px);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rq-auth-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(66, 217, 255, 0.35),
+    rgba(57, 139, 255, 0.18) 50%,
+    rgba(0, 214, 163, 0.16) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.65;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.rq-auth-card:hover::before {
+  opacity: 1;
+}
+
+/* Secondary Info / Workspace Surface */
+.rq-auth-info-card {
+  background: rgba(8, 19, 33, 0.88);
+  border: 1px solid #1c3045;
+  box-shadow: 0 14px 36px -22px rgba(2, 6, 14, 0.78);
+  backdrop-filter: blur(10px);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.rq-auth-info-card:hover {
+  border-color: rgba(66, 217, 255, 0.35);
+  background: rgba(16, 31, 50, 0.92);
+}
+
+/* Input & Select Controls */
+.rq-auth-input {
+  background-color: #081321;
+  border: 1px solid #1c3045;
+  color: #f4f8ff;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rq-auth-input::placeholder {
+  color: rgba(145, 166, 192, 0.52);
+}
+
+.rq-auth-input:hover:not(:focus) {
+  border-color: #294563;
+}
+
+.rq-auth-input:focus {
+  outline: none;
+  background-color: #101f32;
+  border-color: #42d9ff;
+  box-shadow: 0 0 0 3px rgba(66, 217, 255, 0.14);
+}
+
+.rq-auth-input[aria-invalid='true'] {
+  border-color: rgba(248, 113, 113, 0.7);
+}
+
+.rq-auth-input[aria-invalid='true']:focus {
+  border-color: #f87171;
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.15);
+}
+
+/* Refined Cyan-to-Blue Primary Button */
+.rq-auth-btn-primary {
+  background: linear-gradient(135deg, #42d9ff 0%, #398bff 100%);
+  color: #050b16;
+  box-shadow:
+    0 10px 26px -10px rgba(57, 139, 255, 0.45),
+    0 1px 0 0 rgba(255, 255, 255, 0.3) inset;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.rq-auth-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 32px -10px rgba(66, 217, 255, 0.52),
+    0 1px 0 0 rgba(255, 255, 255, 0.38) inset;
+}
+
+.rq-auth-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Restrained Secondary Button */
+.rq-auth-btn-secondary {
+  background: rgba(11, 23, 40, 0.85);
+  border: 1px solid #1c3045;
+  color: #f4f8ff;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.18s ease;
+}
+
+.rq-auth-btn-secondary:hover {
+  background: #101f32;
+  border-color: rgba(66, 217, 255, 0.48);
+  transform: translateY(-1px);
+}
+
+.rq-auth-btn-secondary:active {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rq-auth-root *,
+  .rq-auth-root *::before,
+  .rq-auth-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Floating Side Shields */
+.rq-auth-shield-float {
+  animation: rq-auth-shield-bob 7.5s ease-in-out infinite;
+}
+
+.rq-auth-shield-float-alt {
+  animation: rq-auth-shield-bob-alt 8.5s ease-in-out infinite;
+}
+
+@keyframes rq-auth-shield-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes rq-auth-shield-bob-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 10px, 0);
+  }
+}
+
+.rq-auth-orbit-spin {
+  transform-origin: 75px 76px;
+  animation: rq-auth-spin 28s linear infinite;
+}
+
+.rq-auth-glow-pulse {
+  animation: rq-auth-pulse 6s ease-in-out infinite;
+}
+
+.rq-auth-particle {
+  animation: rq-auth-particle-float 7s ease-in-out infinite;
+}
+
+.rq-auth-streak {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(66, 217, 255, 0.14) 50%,
+    transparent 100%
+  );
+  animation: rq-auth-streak-slide 14s ease-in-out infinite;
+}
+
+@keyframes rq-auth-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rq-auth-pulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes rq-auth-particle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(0, -14px, 0);
+    opacity: 0.8;
+  }
+}
+
+@keyframes rq-auth-streak-slide {
+  0%, 100% {
+    transform: translateX(-18%);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateX(18%);
+    opacity: 0.55;
+  }
+}

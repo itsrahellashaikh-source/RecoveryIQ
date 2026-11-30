@@ -1,0 +1,151 @@
+Age,Income,LoanAmount,CreditScore,YearsExperience,Gender,Education,City,EmploymentType,LoanApproved
+67,,27811.0,586.0,20,Male,Bachelors,New York,Salaried,0
+69,67338.0,39511.0,680.0,2,Female,Bachelors,Chicago,Unemployed,0
+61,54230.0,14952.0,782.0,23,Male,Masters,Chicago,Salaried,1
+43,37229.0,25346.0,300.0,34,Female,,Chicago,Self-Employed,0
+57,55705.0,20336.0,635.0,38,Male,High School,San Francisco,Unemployed,0
+46,38352.0,7087.0,514.0,23,Male,Bachelors,Chicago,Self-Employed,0
+44,,29098.0,785.0,14,Female,High School,New York,Unemployed,0
+39,73604.0,31004.0,687.0,21,Male,,Chicago,Salaried,1
+36,59446.0,28935.0,328.0,27,Female,High School,San Francisco,Unemployed,0
+20,41877.0,17122.0,539.0,12,Female,Masters,San Francisco,Unemployed,0
+27,69038.0,18367.0,555.0,3,Female,PhD,San Francisco,Unemployed,0
+23,19619.0,16569.0,845.0,33,Female,Masters,Houston,Unemployed,0
+47,61403.0,35433.0,461.0,1,Female,High School,Chicago,Self-Employed,0
+49,38797.0,20447.0,498.0,15,Female,PhD,New York,Salaried,0
+19,65603.0,24013.0,444.0,29,Male,Bachelors,Chicago,Unemployed,0
+31,25924.0,31891.0,531.0,39,Male,Masters,San Francisco,Unemployed,0
+24,36558.0,37569.0,648.0,32,Male,High School,Houston,Self-Employed,0
+36,58360.0,37085.0,557.0,1,Female,Bachelors,Houston,Unemployed,0
+51,,21371.0,470.0,28,Male,Masters,New York,Unemployed,0
+63,76188.0,18862.0,718.0,15,Male,Masters,Chicago,Self-Employed,1
+23,52073.0,24851.0,761.0,27,Female,Bachelors,Chicago,Unemployed,0
+64,71109.0,26022.0,673.0,19,Female,Masters,San Francisco,Self-Employed,1
+68,29219.0,8974.0,835.0,3,Female,PhD,New York,Salaried,0
+24,55729.0,29171.0,377.0,36,Male,High School,San Francisco,Self-Employed,1
+52,59052.0,28724.0,633.0,25,Female,High School,Houston,Self-Employed,1
+45,72688.0,17439.0,609.0,2,Male,Bachelors,San Francisco,Self-Employed,1
+69,54697.0,25540.0,522.0,26,Female,PhD,Houston,Unemployed,0
+50,63425.0,31466.0,762.0,6,Female,Masters,Chicago,Unemployed,1
+20,52198.0,7184.0,340.0,13,Female,Masters,Chicago,Salaried,0
+57,73382.0,31554.0,437.0,38,Female,PhD,Houston,Self-Employed,0
+32,39869.0,10655.0,453.0,16,Male,Masters,New York,Unemployed,0
+38,54813.0,17057.0,415.0,28,Male,Bachelors,Chicago,Self-Employed,0
+38,42119.0,5283.0,579.0,2,Female,Bachelors,Houston,Salaried,0
+64,76491.0,9158.0,696.0,14,Male,PhD,San Francisco,Unemployed,0
+47,43026.0,22484.0,793.0,18,Male,PhD,New York,Unemployed,0
+39,39391.0,13003.0,459.0,9,Female,Bachelors,San Francisco,Salaried,1
+23,81652.0,17039.0,357.0,37,Male,High School,San Francisco,Self-Employed,0
+40,37172.0,10960.0,705.0,4,Male,Masters,San Francisco,Self-Employed,0
+26,44687.0,8483.0,685.0,23,Male,Masters,San Francisco,Unemployed,0
+20,59535.0,20802.0,468.0,26,Male,PhD,New York,Unemployed,0
+43,,23568.0,668.0,34,Male,PhD,Chicago,Salaried,1
+50,57078.0,31020.0,348.0,18,Male,PhD,New York,Self-Employed,0
+64,40634.0,34525.0,489.0,10,Male,Bachelors,San Francisco,Self-Employed,0
+41,54394.0,18145.0,317.0,4,Female,PhD,New York,Unemployed,0
+23,50160.0,30861.0,508.0,38,Female,PhD,New York,Salaried,0
+53,31069.0,23068.0,676.0,34,Male,Bachelors,Houston,Unemployed,0
+32,54888.0,23583.0,841.0,22,Male,Bachelors,San Francisco,Self-Employed,1
+21,43736.0,3395.0,631.0,8,Female,PhD,Chicago,Salaried,1
+52,40245.0,29939.0,451.0,36,Male,High School,Houston,Self-Employed,0
+21,23179.0,9838.0,818.0,29,Male,PhD,Chicago,Salaried,0
+44,48741.0,14874.0,,4,Male,High School,New York,Salaried,0
+19,40157.0,30189.0,529.0,26,Female,Bachelors,San Francisco,Salaried,0
+54,63014.0,24371.0,665.0,35,Male,Bachelors,Chicago,Unemployed,0
+64,46936.0,26617.0,410.0,34,Male,PhD,Chicago,Self-Employed,0
+32,63552.0,27208.0,696.0,1,Female,Bachelors,Chicago,Salaried,1
+21,25187.0,14182.0,686.0,34,Female,Bachelors,Houston,Salaried,0
+41,,5867.0,466.0,12,Male,Bachelors,Houston,Unemployed,0
+28,41929.0,20105.0,486.0,7,Female,High School,New York,Self-Employed,0
+63,65099.0,15065.0,322.0,19,Female,Bachelors,San Francisco,Salaried,0
+37,56921.0,19123.0,694.0,25,Female,PhD,Chicago,Unemployed,0
+57,52900.0,18506.0,361.0,2,Female,PhD,San Francisco,Unemployed,1
+20,28844.0,19522.0,745.0,28,Male,Masters,Chicago,Self-Employed,0
+43,33646.0,4358.0,399.0,36,Female,High School,Chicago,Salaried,0
+66,,8563.0,706.0,19,Male,Masters,Chicago,Unemployed,0
+32,56709.0,24069.0,307.0,37,Male,High School,San Francisco,Salaried,0
+51,31712.0,13753.0,371.0,27,Male,Bachelors,Chicago,Salaried,0
+57,50215.0,1779.0,815.0,25,Female,PhD,Chicago,Unemployed,0
+69,51632.0,23054.0,737.0,26,Female,Masters,Chicago,Salaried,1
+28,66037.0,19588.0,830.0,4,Female,Bachelors,Houston,Unemployed,0
+62,65512.0,27516.0,430.0,2,Male,High School,Chicago,Unemployed,0
+58,67360.0,22741.0,399.0,14,Female,Bachelors,New York,Unemployed,0
+23,75712.0,15849.0,415.0,8,Male,Masters,New York,Salaried,0
+49,59812.0,18534.0,668.0,34,Male,Bachelors,Houston,Salaried,1
+25,64849.0,12155.0,475.0,21,Male,PhD,San Francisco,Unemployed,0
+41,49825.0,20507.0,649.0,0,Male,High School,New York,Unemployed,0
+22,53982.0,22971.0,,2,Male,PhD,Chicago,Self-Employed,0
+31,47581.0,29427.0,829.0,23,Male,PhD,San Francisco,Salaried,1
+69,37531.0,9029.0,750.0,12,Female,PhD,Chicago,Self-Employed,0
+42,,23360.0,846.0,32,Female,High School,Houston,Unemployed,0
+49,49201.0,33912.0,647.0,17,Female,PhD,Houston,Unemployed,0
+61,36330.0,-2431.0,518.0,26,Female,PhD,Chicago,Salaried,0
+55,98602.0,9555.0,334.0,18,Male,High School,Chicago,Unemployed,0
+57,41501.0,23577.0,475.0,12,Female,Bachelors,Chicago,Salaried,0
+23,46461.0,11297.0,528.0,4,Male,PhD,Houston,Salaried,0
+65,45698.0,27890.0,422.0,25,Male,Bachelors,San Francisco,Self-Employed,0
+58,45628.0,4.0,810.0,29,Female,Bachelors,Chicago,Unemployed,0
+52,51688.0,21908.0,367.0,25,Male,PhD,New York,Unemployed,0
+43,44447.0,19519.0,354.0,36,Female,Bachelors,Chicago,Unemployed,0
+45,40390.0,28420.0,483.0,7,Male,High School,San Francisco,Unemployed,0
+68,36442.0,21436.0,749.0,36,Male,PhD,San Francisco,Salaried,0
+38,50421.0,14460.0,460.0,17,Female,High School,San Francisco,Salaried,0
+35,46485.0,26536.0,735.0,32,Female,PhD,New York,Salaried,1
+39,13906.0,7758.0,396.0,23,Female,High School,Chicago,Unemployed,0
+35,44191.0,26347.0,,36,Female,Masters,San Francisco,Salaried,1
+23,52702.0,14109.0,684.0,37,Female,High School,San Francisco,Self-Employed,1
+20,53929.0,15818.0,369.0,14,Male,High School,New York,Salaried,0
+40,39282.0,11765.0,324.0,29,Male,Bachelors,San Francisco,Salaried,0
+24,49008.0,18383.0,412.0,7,Female,Masters,San Francisco,Salaried,0
+45,45044.0,10945.0,660.0,35,Male,High School,San Francisco,Self-Employed,1
+30,67100.0,21016.0,617.0,6,Male,High School,San Francisco,Self-Employed,1
+63,53843.0,17681.0,627.0,15,Male,Bachelors,Houston,Unemployed,0
+61,52366.0,20524.0,661.0,35,Male,PhD,New York,Unemployed,0
+26,64048.0,27409.0,432.0,28,Male,High School,New York,Self-Employed,0
+39,58091.0,29280.0,315.0,36,Female,Masters,San Francisco,Self-Employed,0
+64,40087.0,10943.0,680.0,18,Male,PhD,Houston,Self-Employed,1
+49,59911.0,27447.0,591.0,33,Male,Bachelors,San Francisco,Self-Employed,0
+19,46386.0,35680.0,371.0,22,Female,Bachelors,New York,Salaried,0
+35,53525.0,29988.0,411.0,19,Male,,San Francisco,Unemployed,0
+41,16081.0,-1233.0,501.0,18,Male,PhD,Chicago,Self-Employed,0
+35,57044.0,10629.0,595.0,26,Female,High School,New York,Unemployed,0
+66,47391.0,26660.0,750.0,11,Male,Bachelors,San Francisco,Unemployed,0
+26,50270.0,24705.0,684.0,14,Male,PhD,Chicago,Unemployed,1
+38,39855.0,14068.0,535.0,32,Female,,San Francisco,Salaried,0
+39,,19507.0,,20,Male,Bachelors,San Francisco,Self-Employed,1
+23,79224.0,18240.0,509.0,18,Male,Masters,Houston,Unemployed,0
+25,,34203.0,838.0,22,Male,High School,New York,Unemployed,1
+47,32212.0,13412.0,642.0,0,Male,High School,Chicago,Salaried,0
+19,48338.0,25268.0,671.0,12,Female,Masters,New York,Unemployed,1
+37,33247.0,18251.0,571.0,38,Female,Masters,Chicago,Unemployed,0
+39,42624.0,21289.0,547.0,39,Male,PhD,Chicago,Unemployed,0
+26,60158.0,27909.0,338.0,9,Male,Bachelors,New York,Salaried,0
+65,55481.0,16341.0,308.0,28,Male,Masters,Chicago,Self-Employed,0
+25,63770.0,5058.0,382.0,25,Female,Bachelors,San Francisco,Unemployed,0
+58,29503.0,19862.0,798.0,36,Male,Bachelors,Houston,Unemployed,0
+19,47914.0,10560.0,310.0,22,Male,High School,San Francisco,Self-Employed,0
+30,22071.0,14126.0,339.0,19,Male,Bachelors,Houston,Unemployed,0
+43,47188.0,4183.0,658.0,25,Male,Masters,San Francisco,Unemployed,0
+35,,19383.0,841.0,17,Female,Masters,Houston,Self-Employed,1
+68,38829.0,20948.0,380.0,11,Female,PhD,New York,Unemployed,0
+46,51276.0,25082.0,321.0,13,Female,Bachelors,Chicago,Unemployed,0
+52,,27782.0,746.0,32,Female,PhD,Chicago,Salaried,1
+24,55608.0,19378.0,646.0,5,Female,Masters,New York,Self-Employed,1
+58,39085.0,7028.0,810.0,8,Male,Bachelors,Chicago,Salaried,0
+51,46428.0,22485.0,435.0,17,Male,PhD,Houston,Salaried,1
+66,49208.0,7690.0,533.0,12,Female,PhD,Houston,Self-Employed,0
+58,63479.0,7437.0,513.0,29,Male,Bachelors,Houston,Unemployed,0
+47,58089.0,18626.0,732.0,32,Female,PhD,San Francisco,Salaried,1
+27,45641.0,5594.0,330.0,37,Female,Masters,New York,Self-Employed,0
+49,70200.0,6308.0,310.0,14,Female,Masters,New York,Self-Employed,0
+21,85277.0,11956.0,666.0,28,Female,High School,New York,Salaried,1
+54,42179.0,14382.0,581.0,19,Male,Bachelors,Houston,Salaried,0
+61,45496.0,31118.0,361.0,11,Male,High School,New York,Self-Employed,0
+60,54000.0,19642.0,760.0,13,Female,Bachelors,Houston,Salaried,1
+53,51123.0,26486.0,762.0,3,Male,Masters,Chicago,Salaried,1
+68,46550.0,18870.0,331.0,3,Female,Masters,San Francisco,Unemployed,0
+64,33478.0,17558.0,358.0,16,Male,Bachelors,Chicago,Unemployed,0
+62,79100.0,4901.0,391.0,12,Male,High School,San Francisco,Self-Employed,0
+62,35302.0,22447.0,482.0,31,Male,PhD,San Francisco,Self-Employed,0
+59,43326.0,23535.0,,10,Female,Bachelors,New York,Unemployed,0
+67,40850.0,41045.0,542.0,21,Male,Masters,Houston,Self-Employed,0
