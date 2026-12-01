@@ -1,0 +1,22 @@
+{
+  "installCommand": "npm --prefix recoveriq install",
+  "buildCommand": "npm --prefix recoveriq run build",
+  "outputDirectory": "recoveriq/dist",
+  "rewrites": [
+    { "source": "/health", "destination": "/api/index.py" },
+    { "source": "/docs", "destination": "/api/index.py" },
+    { "source": "/openapi.json", "destination": "/api/index.py" },
+    { "source": "/api/:path*", "destination": "/api/index.py" },
+    { "source": "/cases/:path*", "destination": "/api/index.py" },
+    { "source": "/cases", "destination": "/api/index.py" },
+    { "source": "/kpi", "destination": "/api/index.py" },
+    { "source": "/agents", "destination": "/api/index.py" },
+    { "source": "/import/:path*", "destination": "/api/index.py" },
+    { "source": "/case-management/:path*", "destination": "/api/index.py" },
+    { "source": "/operations/:path*", "destination": "/api/index.py" },
+    { "source": "/analytics/:path*", "destination": "/api/index.py" },
+    { "source": "/ai/:path*", "destination": "/api/index.py" },
+    { "source": "/imports/:path*", "destination": "/api/index.py" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

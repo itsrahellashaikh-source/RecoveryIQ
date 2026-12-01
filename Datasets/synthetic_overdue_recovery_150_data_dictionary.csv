@@ -1,0 +1,20 @@
+Column,Meaning,Data type
+account_id,Unique synthetic loan account identifier,String
+borrower_id,Unique synthetic borrower identifier,String
+loan_amount,Original principal loan amount (INR),Integer
+outstanding_amount,Remaining outstanding amount (INR),Integer
+emi_amount,Illustrative monthly EMI amount (INR),Integer
+missed_emi_count,Number of missed EMIs,Integer
+days_past_due,Illustrative days overdue (DPD),Integer
+last_payment_date,Synthetic date of last payment (YYYY-MM-DD),Date
+repayment_history,Categorical summary of repayment pattern,String
+previous_promises,Number of previous promises to pay,Integer
+broken_promises,Number of broken promises; never exceeds previous_promises,Integer
+city,Synthetic location city,String
+state,Synthetic location state/UT,String
+pincode,Example postal PIN code for the city,String
+recovery_status,Illustrative recovery workflow status,String
+recovered_amount,Illustrative amount recovered (INR),Integer
+assigned_agent_id,Synthetic assigned agent identifier,String
+preferred_contact_channel,Illustrative preferred communication channel,String
+record_type,Marks every row as synthetic demo data,String

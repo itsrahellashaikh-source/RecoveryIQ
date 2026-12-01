@@ -1,0 +1,151 @@
+application_id,application_date,age,annual_income,employment_years,home_ownership,purpose,loan_amount,term_months,credit_score,dti_pct,decision,interest_rate,monthly_payment,loan_status,record_type,index
+LN-000001,2024-01-02,41,88000,1,Rent,Credit card payoff,2500,36,683,26.9,Approved,12.04,83.08,Current,Original,
+LN-000002,2024-01-05,64,85500,11,Own,Credit card payoff,5000,36,613,27.0,Approved,20.16,186.23,Current,Original,
+LN-000003,2024-01-08,33,84500,4,Mortgage,Small business,11500,36,704,34.4,Approved,13.47,390.09,Fully paid,Original,
+LN-000004,2024-01-11,56,121000,2,Mortgage,Debt consolidation,8500,36,686,33.2,Approved,12.28,283.46,Current,Original,
+LN-000005,2024-01-15,60,139000,0,Mortgage,Credit card payoff,2500,60,695,25.5,Approved,12.89,56.74,Current,Original,
+LN-000006,2024-01-18,58,59000,1,Mortgage,Credit card payoff,17000,36,701,15.7,Approved,11.89,563.75,Current,Original,
+LN-000007,2024-01-21,36,36500,6,Mortgage,Wedding,9000,36,636,32.5,Denied,,,,Original,
+LN-000008,2024-01-24,64,57500,2,Mortgage,Medical,5000,36,693,20.8,Approved,12.29,166.76,Current,Original,
+LN-000009,2024-01-27,46,57000,3,Rent,Credit card payoff,19500,36,681,21.9,Approved,11.72,645.07,Current,Original,
+LN-000010,2024-01-30,54,39500,6,Mortgage,Debt consolidation,8500,36,667,30.0,Denied,,,,Original,
+LN-000011,2024-02-03,46,96000,1,Mortgage,Debt consolidation,11000,60,589,31.3,Denied,,,,Original,
+LN-000012,2024-02-07,54,60000,6,Own,Debt consolidation,5500,36,784,39.7,Approved,8.47,173.55,Current,Original,
+LN-000013,2024-02-10,42,50000,2,Mortgage,Debt consolidation,7500,36,652,41.3,Denied,,,,Original,
+LN-000014,2024-02-14,40,93000,3,Mortgage,Debt consolidation,4000,60,614,32.9,Denied,,,,Original,
+LN-000015,2024-02-18,68,125000,7,Own,Debt consolidation,10000,36,706,18.5,Approved,11.95,331.9,Current,Original,
+LN-000016,2024-02-21,26,64000,1,Rent,Debt consolidation,22500,60,665,34.9,Denied,,,,Original,
+LN-000017,2024-02-25,47,96000,3,Rent,Debt consolidation,20000,36,735,25.2,Denied,,,,Original,
+LN-000018,2024-02-28,43,25500,1,Own,Credit card payoff,4000,36,714,17.7,Approved,11.59,132.08,Charged off,Original,
+LN-000019,2024-03-04,60,82000,12,Mortgage,Debt consolidation,14000,36,722,19.2,Approved,9.46,448.2,Current,Original,
+LN-000020,2024-03-07,39,93000,7,Rent,Debt consolidation,3000,36,581,25.2,Denied,,,,Original,
+LN-000021,2024-03-11,31,96000,5,Mortgage,Credit card payoff,2500,36,706,17.7,Denied,,,,Original,
+LN-000022,2024-03-14,42,52500,5,Mortgage,Credit card payoff,7500,36,674,11.8,Approved,14.4,257.79,Current,Original,
+LN-000023,2024-03-18,55,74500,18,Mortgage,Credit card payoff,12500,36,791,22.4,Approved,7.61,389.46,Current,Original,
+LN-000024,2024-03-21,50,88500,12,Mortgage,Debt consolidation,3500,60,760,15.7,Approved,8.46,71.74,Current,Original,
+LN-000025,2024-03-25,47,124000,15,Mortgage,Credit card payoff,8500,36,592,41.3,Denied,,,,Original,
+LN-000026,2024-03-29,30,28500,2,Mortgage,Credit card payoff,5500,60,598,15.1,Denied,,,,Original,
+LN-000027,2024-04-02,45,39000,2,Mortgage,Debt consolidation,29000,36,668,25.0,Denied,,,,Original,
+LN-000028,2024-04-05,40,75000,1,Mortgage,Car,11500,36,672,33.5,Approved,15.68,402.49,Current,Original,
+LN-000029,2024-04-09,44,53500,0,Mortgage,Home improvement,5500,36,684,26.4,Approved,12.08,182.89,Current,Original,
+LN-000030,2024-04-12,62,98000,2,Mortgage,Debt consolidation,6000,36,816,44.5,Approved,8.32,188.91,Current,Original,
+LN-000031,2024-04-16,37,74000,12,Rent,Debt consolidation,8000,36,817,12.5,Approved,6.67,245.81,Current,Original,
+LN-000032,2024-04-19,25,44500,0,Rent,Credit card payoff,15500,60,765,35.5,Approved,9.5,325.53,Current,Original,
+LN-000033,2024-04-24,60,33000,2,Mortgage,Home improvement,12000,36,741,24.5,Denied,,,,Original,
+LN-000034,2024-04-27,50,84000,5,Rent,Debt consolidation,8000,60,685,40.2,Denied,,,,Original,
+LN-000035,2024-05-01,42,117000,4,Rent,Debt consolidation,10000,36,778,29.4,Approved,7.56,311.34,Current,Original,
+LN-000036,2024-05-04,41,138000,4,Mortgage,Medical,7500,36,739,26.1,Approved,9.88,241.58,Current,Original,
+LN-000037,2024-05-08,48,64500,1,Mortgage,Debt consolidation,22000,60,696,38.7,Denied,,,,Original,
+LN-000038,2024-05-12,34,73500,5,Rent,Credit card payoff,2500,36,673,21.4,Denied,,,,Original,
+LN-000039,2024-05-15,54,82000,13,Rent,Credit card payoff,3000,36,762,27.3,Approved,7.28,93.02,Fully paid,Original,
+LN-000040,2024-05-20,61,83000,1,Mortgage,Debt consolidation,8500,36,724,40.1,Approved,9.64,272.84,Current,Original,
+LN-000041,2024-05-23,33,58000,0,Mortgage,Credit card payoff,11000,36,643,18.2,Approved,14.93,380.94,Current,Original,
+LN-000042,2024-05-27,46,80000,16,Mortgage,Debt consolidation,4000,36,625,15.9,Denied,,,,Original,
+LN-000043,2024-05-30,46,105000,5,Rent,Home improvement,25000,36,731,38.7,Approved,9.83,804.69,Current,Original,
+LN-000044,2024-06-03,54,88000,2,Mortgage,Debt consolidation,3500,36,687,35.6,Approved,12.83,117.64,Fully paid,Original,
+LN-000045,2024-06-06,55,124500,0,Own,Wedding,11000,36,723,35.7,Approved,10.19,355.92,Current,Original,
+LN-000046,2024-06-10,50,64500,1,Mortgage,Debt consolidation,24000,60,706,40.7,Approved,13.75,555.33,Current,Original,
+LN-000047,2024-06-14,32,107500,0,Rent,Small business,16500,36,709,27.9,Approved,12.81,554.44,Current,Original,
+LN-000048,2024-06-18,49,124500,5,Own,Debt consolidation,7500,60,718,35.3,Approved,13.68,173.27,Current,Original,
+LN-000049,2024-06-21,49,114000,6,Rent,Debt consolidation,23500,60,735,32.8,Approved,10.92,510.01,Fully paid,Original,
+LN-000050,2024-06-25,59,81500,13,Mortgage,Home improvement,6000,36,688,22.3,Approved,12.06,199.46,Fully paid,Original,
+LN-000051,2024-06-28,52,67000,2,Rent,Car,9500,60,597,21.4,Denied,,,,Original,
+LN-000052,2024-07-02,28,83000,0,Mortgage,Credit card payoff,14500,60,775,28.1,Approved,8.85,299.94,Current,Original,
+LN-000053,2024-07-05,33,46500,2,Own,Debt consolidation,5500,36,582,8.6,Denied,,,,Original,
+LN-000054,2024-07-09,64,100000,21,Rent,Wedding,5000,36,826,33.7,Approved,7.74,156.08,Current,Original,
+LN-000055,2024-07-13,62,80000,5,Mortgage,Debt consolidation,13000,60,703,17.7,Approved,12.37,291.61,Fully paid,Original,
+LN-000056,2024-07-17,50,58000,0,Own,Credit card payoff,10000,36,555,18.3,Denied,,,,Original,
+LN-000057,2024-07-20,39,99000,9,Mortgage,Debt consolidation,3000,60,692,24.7,Approved,12.94,68.17,Current,Original,
+LN-000058,2024-07-24,44,68000,12,Mortgage,Wedding,7500,36,756,31.4,Approved,9.31,239.58,Current,Original,
+LN-000059,2024-07-28,49,129000,4,Mortgage,Credit card payoff,2000,60,593,27.5,Denied,,,,Original,
+LN-000060,2024-07-31,32,107000,9,Rent,Credit card payoff,5000,60,728,15.1,Approved,10.09,106.46,Current,Original,
+LN-000061,2024-08-04,39,42000,6,Rent,Home improvement,22500,60,669,19.3,Denied,,,,Original,
+LN-000062,2024-08-08,59,63500,5,Own,Debt consolidation,16500,36,664,5.9,Approved,14.97,571.74,Current,Original,
+LN-000063,2024-08-12,47,48500,4,Rent,Debt consolidation,25000,60,790,26.0,Approved,8.31,510.63,Current,Original,
+LN-000064,2024-08-15,54,94500,12,Mortgage,Credit card payoff,4500,36,592,29.4,Denied,,,,Original,
+LN-000065,2024-08-19,26,68500,0,Rent,Car,17000,36,605,34.2,Denied,,,,Original,
+LN-000066,2024-08-22,39,71000,3,Rent,Debt consolidation,18500,60,686,27.6,Denied,,,,Original,
+LN-000067,2024-08-26,38,78500,7,Mortgage,Credit card payoff,11500,36,731,30.1,Approved,9.66,369.24,Current,Original,
+LN-000068,2024-08-29,48,78000,2,Rent,Medical,10500,60,713,35.5,Denied,,,,Original,
+LN-000069,2024-09-03,46,50000,2,Rent,Credit card payoff,3500,36,594,29.1,Denied,,,,Original,
+LN-000070,2024-09-06,57,44000,0,Rent,Medical,6500,36,759,32.8,Approved,9.89,209.4,Current,Original,
+LN-000071,2024-09-10,42,63000,9,Mortgage,Debt consolidation,6000,36,767,19.4,Approved,7.69,187.16,Current,Original,
+LN-000072,2024-09-13,61,107500,12,Mortgage,Debt consolidation,3000,36,645,17.8,Approved,15.11,104.16,Current,Original,
+LN-000073,2024-09-17,47,64500,16,Own,Debt consolidation,5500,36,716,30.3,Approved,12.62,184.31,Fully paid,Original,
+LN-000074,2024-09-20,40,78500,6,Rent,Medical,4000,36,795,27.7,Approved,7.51,124.44,Current,Original,
+LN-000075,2024-09-24,64,123500,0,Own,Wedding,4500,36,757,22.9,Approved,8.93,142.95,Current,Original,
+LN-000076,2024-09-28,54,88000,1,Mortgage,Credit card payoff,18500,36,622,16.6,Denied,,,,Original,
+LN-000077,2024-10-02,42,88500,3,Mortgage,Home improvement,5500,36,694,21.0,Approved,11.89,182.39,Charged off,Original,
+LN-000078,2024-10-05,54,51500,13,Own,Credit card payoff,8500,36,770,30.8,Approved,7.42,264.09,Current,Original,
+LN-000079,2024-10-09,38,97500,19,Mortgage,Home improvement,6000,60,784,27.8,Approved,8.9,124.26,Fully paid,Original,
+LN-000080,2024-10-13,41,139500,13,Rent,Credit card payoff,2500,60,825,29.7,Approved,9.28,52.24,Fully paid,Original,
+LN-000081,2024-10-16,44,81500,10,Rent,Debt consolidation,14500,36,723,12.7,Approved,9.0,461.1,Fully paid,Original,
+LN-000082,2024-10-20,56,38500,2,Own,Credit card payoff,22000,60,644,17.0,Denied,,,,Original,
+LN-000083,2024-10-24,50,36000,9,Rent,Home improvement,11500,36,805,32.2,Approved,7.39,357.14,Current,Original,
+LN-000084,2024-10-28,58,117000,2,Own,Home improvement,14000,36,791,27.2,Approved,7.85,437.74,Fully paid,Original,
+LN-000085,2024-10-31,30,42500,2,Mortgage,Wedding,5500,36,653,38.1,Approved,16.1,193.64,Fully paid,Original,
+LN-000086,2024-11-04,44,41500,7,Mortgage,Debt consolidation,13500,60,680,35.4,Denied,,,,Original,
+LN-000087,2024-11-07,38,67500,3,Mortgage,Medical,2000,36,719,28.0,Approved,11.89,66.32,Fully paid,Original,
+LN-000088,2024-11-11,54,177500,26,Own,Credit card payoff,12000,36,811,34.5,Approved,8.43,378.42,Current,Original,
+LN-000089,2024-11-14,46,71500,2,Rent,Debt consolidation,9000,60,747,35.1,Approved,10.94,195.41,Current,Original,
+LN-000090,2024-11-19,57,25500,1,Own,Debt consolidation,5500,36,797,28.5,Approved,7.7,171.59,Fully paid,Original,
+LN-000091,2024-11-22,46,111500,0,Mortgage,Small business,5500,36,724,35.8,Approved,10.58,178.97,Current,Original,
+LN-000092,2024-11-26,23,54500,1,Mortgage,Small business,11500,36,676,25.4,Approved,16.23,405.61,Fully paid,Original,
+LN-000093,2024-11-29,54,88500,2,Mortgage,Debt consolidation,4500,36,711,13.6,Approved,11.98,149.42,Current,Original,
+LN-000094,2024-12-03,44,43000,1,Mortgage,Small business,6000,36,663,24.6,Approved,16.02,211.0,Current,Original,
+LN-000095,2024-12-08,47,37500,1,Mortgage,Medical,3000,36,670,46.3,Denied,,,,Original,
+LN-000096,2024-12-12,43,50500,5,Rent,Debt consolidation,26500,60,692,28.3,Approved,12.92,601.87,Current,Original,
+LN-000097,2024-12-17,35,43000,4,Mortgage,Credit card payoff,6500,36,671,21.4,Approved,15.0,225.32,Late,Original,
+LN-000098,2024-12-20,51,80500,2,Own,Credit card payoff,3000,36,673,40.7,Approved,16.33,105.96,Current,Original,
+LN-000099,2024-12-25,59,50000,0,Mortgage,Home improvement,19500,36,614,31.5,Denied,,,,Original,
+LN-000100,2024-12-30,49,126500,3,Mortgage,Debt consolidation,3500,36,683,32.7,Denied,,,,Original,
+SYN-LN-001,2025-01-02,68,89000,13,Own,Credit card payoff,5000,36,622,26.4,Approved,21.2,195.84,Fully paid,Synthetic,100.0
+SYN-LN-002,2025-01-05,36,76000,7,Mortgage,Credit card payoff,12500,36,748,28.0,Approved,9.62,399.69,Fully paid,Synthetic,101.0
+SYN-LN-003,2025-01-08,37,89500,5,Mortgage,Home improvement,6000,36,719,17.2,Approved,12.51,209.35,Late,Synthetic,102.0
+SYN-LN-004,2025-01-11,35,119000,1,Rent,Small business,18000,36,724,30.3,Approved,12.15,573.68,Current,Synthetic,103.0
+SYN-LN-005,2025-01-14,40,60000,10,Mortgage,Wedding,6500,36,761,35.4,Approved,9.08,202.51,Late,Synthetic,104.0
+SYN-LN-006,2025-01-17,48,113000,8,Rent,Debt consolidation,25000,60,710,36.2,Approved,10.36,514.74,Current,Synthetic,105.0
+SYN-LN-007,2025-01-20,51,97000,14,Mortgage,Debt consolidation,3000,60,769,12.1,Approved,8.55,62.15,Current,Synthetic,106.0
+SYN-LN-008,2025-01-23,46,56500,10,Mortgage,Debt consolidation,5500,36,750,19.2,Approved,7.99,178.26,Current,Synthetic,107.0
+SYN-LN-009,2025-01-26,52,132500,3,Mortgage,Debt consolidation,7500,36,673,30.7,Approved,12.4,252.56,Current,Synthetic,108.0
+SYN-LN-010,2025-01-29,40,67500,10,Mortgage,Debt consolidation,6500,36,777,23.2,Approved,7.84,206.71,Current,Synthetic,109.0
+SYN-LN-011,2025-02-01,40,38500,0,Mortgage,Small business,7000,36,684,28.2,Approved,16.29,250.32,Fully paid,Synthetic,110.0
+SYN-LN-012,2025-02-04,50,112500,4,Rent,Debt consolidation,25000,60,726,30.1,Approved,10.83,538.09,Current,Synthetic,111.0
+SYN-LN-013,2025-02-07,46,84500,11,Rent,Debt consolidation,16500,36,734,15.0,Approved,8.47,493.8,Current,Synthetic,112.0
+SYN-LN-014,2025-02-10,53,54500,6,Own,Debt consolidation,6000,36,764,36.9,Approved,8.77,196.03,Late,Synthetic,113.0
+SYN-LN-015,2025-02-13,50,108500,1,Mortgage,Small business,5000,36,721,36.3,Approved,10.17,156.39,Current,Synthetic,114.0
+SYN-LN-016,2025-02-16,43,104000,3,Rent,Home improvement,23000,36,728,35.0,Approved,9.54,718.47,Fully paid,Synthetic,115.0
+SYN-LN-017,2025-02-19,55,36500,11,Rent,Home improvement,10500,36,824,35.7,Approved,7.05,311.08,Charged off,Synthetic,116.0
+SYN-LN-018,2025-02-22,45,65000,14,Mortgage,Wedding,7000,36,739,34.9,Approved,8.91,214.0,Late,Synthetic,117.0
+SYN-LN-019,2025-02-25,39,96000,0,Rent,Credit card payoff,3000,36,685,26.4,Approved,12.17,100.77,Late,Synthetic,118.0
+SYN-LN-020,2025-02-28,59,113500,12,Mortgage,Debt consolidation,3000,36,633,19.9,Approved,15.21,104.85,Current,Synthetic,119.0
+SYN-LN-021,2025-03-03,51,63000,3,Mortgage,Debt consolidation,26000,60,709,38.1,Approved,13.72,600.29,Fully paid,Synthetic,120.0
+SYN-LN-022,2025-03-06,38,42000,4,Mortgage,Credit card payoff,6000,36,679,20.6,Approved,15.74,218.25,Charged off,Synthetic,121.0
+SYN-LN-023,2025-03-09,57,109500,4,Mortgage,Debt consolidation,8000,36,699,29.7,Approved,11.82,256.79,Current,Synthetic,122.0
+SYN-LN-024,2025-03-12,40,73000,12,Rent,Debt consolidation,13000,36,707,13.4,Approved,9.52,437.29,Late,Synthetic,123.0
+SYN-LN-025,2025-03-15,58,129000,1,Own,Home improvement,12500,36,783,24.7,Approved,7.86,391.34,Fully paid,Synthetic,124.0
+SYN-LN-026,2025-03-18,33,44000,2,Mortgage,Wedding,5500,36,663,40.4,Approved,15.78,189.79,Charged off,Synthetic,125.0
+SYN-LN-027,2025-03-21,41,97000,0,Rent,Credit card payoff,3000,36,697,29.7,Approved,11.57,95.8,Late,Synthetic,126.0
+SYN-LN-028,2025-03-24,60,88000,19,Rent,Wedding,5000,36,838,35.1,Approved,7.31,147.41,Late,Synthetic,127.0
+SYN-LN-029,2025-03-27,53,80500,0,Mortgage,Debt consolidation,4000,36,702,12.2,Approved,12.03,133.37,Fully paid,Synthetic,128.0
+SYN-LN-030,2025-03-30,48,52500,4,Rent,Debt consolidation,23000,60,670,30.6,Approved,12.99,525.21,Current,Synthetic,129.0
+SYN-LN-031,2025-04-02,44,52000,4,Rent,Credit card payoff,19000,36,705,21.4,Approved,11.23,602.25,Charged off,Synthetic,130.0
+SYN-LN-032,2025-04-05,43,84000,7,Mortgage,Credit card payoff,11000,36,752,32.7,Approved,10.06,367.81,Charged off,Synthetic,131.0
+SYN-LN-033,2025-04-08,34,101500,9,Mortgage,Debt consolidation,3000,60,701,20.9,Approved,12.42,65.43,Late,Synthetic,132.0
+SYN-LN-034,2025-04-11,39,94000,0,Rent,Credit card payoff,2500,36,681,23.8,Approved,11.82,81.56,Current,Synthetic,133.0
+SYN-LN-035,2025-04-14,45,141500,1,Mortgage,Debt consolidation,3500,36,691,30.2,Denied,,,,Synthetic,134.0
+SYN-LN-036,2025-04-17,50,77500,14,Mortgage,Debt consolidation,3500,36,640,18.2,Denied,,,,Synthetic,135.0
+SYN-LN-037,2025-04-20,37,97000,5,Rent,Debt consolidation,3500,36,559,25.6,Denied,,,,Synthetic,136.0
+SYN-LN-038,2025-04-23,50,40000,0,Mortgage,Debt consolidation,30000,36,660,25.0,Denied,,,,Synthetic,137.0
+SYN-LN-039,2025-04-26,27,57000,1,Rent,Debt consolidation,20000,60,672,35.8,Denied,,,,Synthetic,138.0
+SYN-LN-040,2025-04-29,48,124500,3,Mortgage,Debt consolidation,3000,36,706,29.8,Denied,,,,Synthetic,139.0
+SYN-LN-041,2025-05-02,48,70500,0,Mortgage,Debt consolidation,21000,60,694,35.3,Denied,,,,Synthetic,140.0
+SYN-LN-042,2025-05-05,46,77000,0,Rent,Medical,9500,60,689,35.9,Denied,,,,Synthetic,141.0
+SYN-LN-043,2025-05-08,52,94000,7,Rent,Debt consolidation,8000,60,681,38.7,Denied,,,,Synthetic,142.0
+SYN-LN-044,2025-05-11,35,40500,8,Mortgage,Wedding,8000,36,631,33.7,Denied,,,,Synthetic,143.0
+SYN-LN-045,2025-05-14,42,41000,7,Rent,Home improvement,20500,60,690,20.1,Denied,,,,Synthetic,144.0
+SYN-LN-046,2025-05-17,49,69000,1,Rent,Car,10500,60,621,22.8,Denied,,,,Synthetic,145.0
+SYN-LN-047,2025-05-20,45,57500,1,Mortgage,Debt consolidation,22000,60,688,36.3,Denied,,,,Synthetic,146.0
+SYN-LN-048,2025-05-23,54,83000,2,Mortgage,Credit card payoff,15500,36,647,14.1,Denied,,,,Synthetic,147.0
+SYN-LN-049,2025-05-26,55,35500,4,Mortgage,Debt consolidation,8500,36,649,30.5,Denied,,,,Synthetic,148.0
+SYN-LN-050,2025-05-29,49,76500,2,Rent,Medical,10500,60,727,37.6,Denied,,,,Synthetic,149.0

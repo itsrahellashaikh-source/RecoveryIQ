@@ -1,0 +1,7 @@
+{
+  "name": "recoveryiq",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix recoveriq run build"
+  }
+}
